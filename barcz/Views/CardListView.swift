@@ -138,7 +138,7 @@ struct CardListView: View {
                         VStack(spacing: 4) {
                             Image(systemName: category.icon)
                                 .font(.body)
-                                .symbolEffect(.bounce, options: .repeating, value: selectedTab == category)
+                                .symbolEffect(.bounce, value: selectedTab == category)
                             Text(category.displayName)
                                 .font(.caption2)
                                 .lineLimit(1)
@@ -151,8 +151,8 @@ struct CardListView: View {
                             selectedTab == category
                                 ? LinearGradient(
                                     gradient: Gradient(colors: [
-                                        Color.blue.opacity(0.9),
-                                        Color.blue.opacity(0.7)
+                                        Color.blue.opacity(0.5),
+                                        Color.blue.opacity(0.9)
                                     ]),
                                     startPoint: .topLeading,
                                     endPoint: .bottomTrailing
