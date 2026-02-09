@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		118D9BEC2F3A4E2200019284 /* barcz.icon in Resources */ = {isa = PBXBuildFile; fileRef = 118D9BEB2F3A4E2200019284 /* barcz.icon */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXCopyFilesBuildPhase section */
 		11A945A72F390FA4005C2D6C /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
@@ -20,6 +24,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		118D9BEB2F3A4E2200019284 /* barcz.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = barcz.icon; sourceTree = "<group>"; };
 		11A945362F38F9FD005C2D6C /* barcz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = barcz.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		11A9458E2F390FA3005C2D6C /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		11A945902F390FA3005C2D6C /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
@@ -50,6 +55,7 @@
 				11A945382F38F9FD005C2D6C /* barcz */,
 				11A9458D2F390FA3005C2D6C /* Frameworks */,
 				11A945372F38F9FD005C2D6C /* Products */,
+				118D9BEB2F3A4E2200019284 /* barcz.icon */,
 			);
 			sourceTree = "<group>";
 		};
@@ -135,6 +141,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				118D9BEC2F3A4E2200019284 /* barcz.icon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -273,7 +280,7 @@
 		11A945442F38F9FF005C2D6C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = barcz;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = barcz/barcz.entitlements;
 				CODE_SIGN_STYLE = Automatic;
@@ -308,7 +315,7 @@
 		11A945452F38F9FF005C2D6C /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = barcz;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = barcz/barcz.entitlements;
 				CODE_SIGN_STYLE = Automatic;
